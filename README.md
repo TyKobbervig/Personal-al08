@@ -54,3 +54,15 @@ This assignment helped me understand the difference between graph traversal and 
 
 I discussed traversal logic, neighbor ordering, and path reconstruction with my programming partner during paired development sessions.
 
+## Instructor Comments
+
+### Quality Work
+
+- Your case A explanation identifies the correct six-hop route and why blocking Office changes it.
+- Your traversal and parent-link explanations distinguish exploration from finding a route.
+
+### Suggested Improvements
+
+- Add focused checks for blocked endpoints, traversal order, and the repaired model; include a small traversal-state example.
+- Preserve the supplied app runner and save your issued restriction so command-line overrides work. Note what the graph leaves out, such as travel time or distance.
+
